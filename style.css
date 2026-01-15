@@ -1,0 +1,27 @@
+body{
+  margin:0;
+  background:#111;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  font-family:Arial;
+}
+
+.box{
+  background:#222;
+  color:white;
+  padding:20px;
+  width:90%;
+  max-width:350px;
+  text-align:center;
+  border-radius:12px;
+}
+
+button{
+  padding:10px 20px;
+  border:none;
+  background:lime;
+  border-radius:6px;
+  cursor:pointer;
+}

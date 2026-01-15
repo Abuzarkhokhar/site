@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Abuzar | Projects</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="https://abuzarkhokhar.github.io/foodi/" target="_blank">Food Web</a></li>
+        <li><a href="https://abuzarkhokhar375-png.github.io/Tic/" target="_blank">Tic Tac Toe</a></li>
+        <li><a href="https://abuzarkhokhar.github.io/watch/" target="_blank">Watch</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Projects -->
+  <main class="projects">
+    <div class="project-card">
+      <a href="https://abuzarkhokhar.github.io/watch/" target="_blank">
+        <img src="watch.png" alt="Watch Project">
+      </a>
+      <h3>Watch Project</h3>
+    </div>
+
+    <div class="project-card">
+      <a href="https://abuzarkhokhar.github.io/foodi/" target="_blank">
+        <img src="food.png" alt="Food Web">
+      </a>
+      <h3>Food Web</h3>
+    </div>
+
+    <div class="project-card">
+      <a href="https://abuzarkhokhar375-png.github.io/Tic/" target="_blank">
+        <img src="image.png" alt="Tic Tac Toe">
+      </a>
+      <h3>Tic Tac Toe</h3>
+    </div>
+    <div class="project-card">
+      <a href="tool/index.html" target="_blank">
+        <img src="tool/jgyggh.png" alt="Tic Tac Toe">
+      </a>
+      <h3>Color picker</h3>
+    </div>
+    <div class="project-card">
+      <a href="tool/html.html" target="_blank">
+        <img src="tool/image.png" >
+      </a>
+      <h3>joke Generator</h3>
+    </div>
+    <div class="project-card">
+      <a href="alram/index.html" target="_blank">
+        <img src="alram/image.png" >
+      </a>
+      <h3>joke Generator</h3>
+    </div>
+  </main>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('navLinks');
+
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+      hamburger.classList.toggle('toggle');
+    });
+  </script>
+</body>
+</html>
